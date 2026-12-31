@@ -46,6 +46,7 @@ Once nanobot replies, you can ask it directly in chat to help configure your nex
 | Run nanobot continuously | [Deployment](./deployment.md) |
 | Run separate bots or workspaces | [Multiple Instances](./multiple-instances.md) |
 | Call nanobot from Python | [Python SDK](./python-sdk.md) |
+| Call nanobot from an OpenAI client | [Local Chat Completions](./guides/local-chat-completions.md) |
 
 For shorter, outcome-focused walkthroughs, browse the [task guide index](./guides/README.md).
 
